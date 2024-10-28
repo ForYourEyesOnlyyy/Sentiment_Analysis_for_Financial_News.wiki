@@ -1,5 +1,3 @@
-# Data Preprocessing and Pipelines
-
 Data preprocessing is managed by ZenML, ensuring consistency and efficiency in data handling across experiments and deployments. The main pipeline, `training_data_pipeline`, transforms raw data into processed data loaders ready for model training. The pipeline is configurable via `TrainingPipelineParams`, allowing for adjustments in batch size, tokenizer, and train-test split ratio.
 
 ## Pipeline Steps
