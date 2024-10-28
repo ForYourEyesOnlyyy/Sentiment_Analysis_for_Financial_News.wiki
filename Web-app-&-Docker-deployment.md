@@ -11,8 +11,8 @@ Example request to the FastAPI endpoint:
 ```python
 import requests
 
-response = requests.post("http://localhost:8000/predict", json={"text": "Sample financial news tweet"})
-print(response.json())  # {'sentiment': 'positive', 'inference_time': 0.06371}
+response = requests.post("http://localhost:8000/predict", json={"tweet": "Sample financial news tweet"})
+print(response.json())  # {'tweet': 'Sample financial news tweet', 'sentiment': 'positive', 'processing_time_seconds': 0.06371}
 ```
 
 ## User Interface with Streamlit
