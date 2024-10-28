@@ -18,7 +18,7 @@ Use the links below to navigate through the documentation:
 
 **Sentiment Analysis for Financial News** is a machine learning-based solution designed to classify the sentiment of financial news tweets as positive, negative, or neutral. This project assists investors and analysts in making data-driven decisions by providing insights into the market’s emotional tone. Using PyTorch and BERT for natural language processing, it leverages the latest advancements in NLP to capture nuanced sentiment patterns in financial data.
 
-##Overview
+## Overview
 
 ### Key Features
 
