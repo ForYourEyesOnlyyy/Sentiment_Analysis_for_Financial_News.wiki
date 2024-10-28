@@ -1,4 +1,4 @@
-# Documentation
+# Navigation
 
 - [Home](Home)
 - [Components](Components)
