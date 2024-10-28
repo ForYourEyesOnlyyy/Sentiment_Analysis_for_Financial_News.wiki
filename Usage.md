@@ -2,7 +2,7 @@ This page provides guidance on using the **Sentiment Analysis for Financial News
 
 ---
 
-### UI
+### User Interface
 
 > **Note:**  
 > If you are running the project for the first time, execute the setup script to install dependencies and set up the environment:
