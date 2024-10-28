@@ -1,0 +1,1 @@
+© 2023 Sentiment Analysis for Financial News. Developed by [Maxim Martyshov](#), [Elisey Smirnov](#), and [Macan Romeev](#). All rights reserved.
