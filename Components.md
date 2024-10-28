@@ -53,8 +53,8 @@ Sentiment-Analysis-for-Financial-News/
 
 For a deeper understanding of each core component, explore the following sections:
 
-- - [Data Processing & Pipelines](Data-Processing-&-Pipelines): Details on the ZenML-driven data processing pipeline, including loading, preprocessing, splitting, and data loader preparation.
-- [Model Training and Experiment Tracking](model-training-and-experiment-tracking.md): Information on model training workflows, MLflow tracking, and model versioning.
-- [Web App](web-app.md): Overview of the web application, including the FastAPI-based REST API, Streamlit UI, and Docker deployment setup.
+- [Data Processing & Pipelines](Data-Processing-&-Pipelines): Details on the ZenML-driven data processing pipeline, including loading, preprocessing, splitting, and data loader preparation.
+- [Model Training & Experiment Tracking](Model-Training-&-Experiment-Tracking): Information on model training workflows, MLflow tracking, and model versioning.
+- [Web App & Docker Deployment(Web-App-&-Docker-Deployment): Overview of the web application, including the FastAPI-based REST API, Streamlit UI, and Docker deployment setup.
 
 Each page provides an in-depth look at the corresponding workflows, code snippets, and configurations essential for using and extending the project.
