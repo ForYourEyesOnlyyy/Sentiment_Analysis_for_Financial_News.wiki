@@ -126,5 +126,3 @@ To start the web app, users can either run the application via Docker Compose or
 This comprehensive setup enables efficient deployment, seamless inter-service communication, and quick access to real-time sentiment predictions.
 
 --- 
-
-This **Components** page provides a high-level overview of each major aspect of the project, from data handling to deployment, and gives users a clear understanding of how to navigate and use the various components.
